@@ -1,0 +1,14 @@
+{
+  "random start": {
+    "method": "random start",
+    "learning_rate": 0.003,
+    "weight_decay": 10,
+    "val_accuracy": 71.432
+  },
+  "CLIP start": {
+    "method": "CLIP start",
+    "learning_rate": 0.0001,
+    "weight_decay": 10,
+    "val_accuracy": 74.568
+  }
+}
